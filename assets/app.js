@@ -43,5 +43,17 @@ document.addEventListener("click", (e) => {
   }
 });
 
+// The static preview has no server, so the form sends nothing and says so.
+const PREVIEW_NOTE = {
+  en: "Preview only: the form works, but nothing was sent.",
+  sk: "Len ukážka: formulár funguje, ale nič sa neodoslalo.",
+  "zh-Hans": "仅为预览：表单可用，但未发送任何内容。",
+};
+document.addEventListener("submit", (e) => {
+  if (!e.target.matches("[data-lead-form]")) return;
+  e.preventDefault();
+  e.target.querySelector("[role=status]").textContent = PREVIEW_NOTE[document.documentElement.lang];
+});
+
 window.addEventListener("hashchange", route);
 route();

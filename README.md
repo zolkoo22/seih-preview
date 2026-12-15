@@ -1,6 +1,6 @@
 # seih.eu preview
 
-Review preview of the SEIH website (Slovak Energy Investment Holding a.s.),
+Review preview of the SEIH website (Slovak Energy Investment Holding, s. r. o.),
 served by GitHub Pages. Draft, not the live site.
 
 A plain static page: open `index.html` in a browser, no server or build
