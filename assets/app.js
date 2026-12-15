@@ -1,6 +1,6 @@
 // Router for the single-file build. Routes: #/<lang>/<page>[/<anchor>]
 const LANGS = ["en", "sk", "zh"];
-const PAGES = ["home", "energy-market", "sitemap"];
+const PAGES = ["home", "energy-market", "sitemap", "privacy"];
 let current = null;
 
 // Single-file build: images come inlined from IMAGES. Split build: plain src.
