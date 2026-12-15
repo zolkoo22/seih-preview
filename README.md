@@ -4,7 +4,7 @@ Review preview of the SEIH website (Slovak Energy Investment Holding, s. r. o.),
 served by GitHub Pages. Draft, not the live site.
 
 A plain static page: open `index.html` in a browser, no server or build
-needed. Home, energy market, sitemap and privacy policy (placeholder) in English, Slovak and Simplified
+needed. Home, energy market, sitemap and privacy policy in English, Slovak and Simplified
 Chinese. It carries a noindex tag, so search engines do not list it.
 
 ```
